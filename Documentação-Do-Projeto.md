@@ -96,14 +96,22 @@
 
 <h3>Configurar as variáveis de ambiente do ambiente de deploy:</h3>
 
-<code>heroku config:set APP_KEY=key</code><br>
-<code>heroku config:set APP_DEBUG=true</code><br>
-<code>heroku config:set DB_CONNECTION=pgsql</code><br>
-<code>heroku config:set DB_HOST=host</code><br>
-<code>heroku config:set DB_PORT=5432</code><br>
-<code>heroku config:set DB_DATABASE=database</code><br>
-<code>heroku config:set DB_USERNAME=user</code><br>
-<code>heroku config:set DB_PASSWORD=password</code><br>
+<code>heroku config:set APP_KEY=key</code>
+<br>
+<code>heroku config:set APP_DEBUG=true</code>
+<br>
+<code>heroku config:set DB_CONNECTION=pgsql</code>
+<br>
+<code>heroku config:set DB_HOST=host</code>
+<br>
+<code>heroku config:set DB_PORT=5432</code>
+<br>
+<code>heroku config:set DB_DATABASE=database</code>
+<br>
+<code>heroku config:set DB_USERNAME=user</code>
+<br>
+<code>heroku config:set DB_PASSWORD=password</code>
+<br>
 
 <h1>Erros e Soluções do Projeto</h1>
 <p>

@@ -8,8 +8,8 @@
 <p>Nesta versão estará sendo feita um módulo de controle de versionamento no lado do cliente.</p>
 
 <h3>Aplicações</h3>
-    <li><a href="http://projetolaravel1.herokuapp.com/login">Versão 1 - Controle de versão no lado do servidor</a></li>
-    <li><a href="http://projetolaravel2.herokuapp.com/login">Versão 2 - Controle de versão no lado do cliente</a></li>
+    <li><a href="http://projetolaravel20.herokuapp.com/login">Versão 1 - Controle de versão no lado do servidor</a></li>
+    <li><a href="http://projetolaravel21.herokuapp.com/login">Versão 2 - Controle de versão no lado do cliente</a></li>
 
 
 

@@ -8,8 +8,14 @@
 <p>Nesta versão estará sendo feita um módulo de controle de versionamento no lado do cliente.</p>
 
 <h3>Aplicações</h3>
-    <li><a href="http://projetolaravel20.herokuapp.com/login">Versão 1 - Controle de versão no lado do servidor</a></li>
-    <li><a href="http://projetolaravel21.herokuapp.com/login">Versão 2 - Controle de versão no lado do cliente</a></li>
+<li><a href="http://projetolaravel20.herokuapp.com/login">Versão 1 - Controle de versão no lado do servidor</a>
+</li>
+<p><a href="https://travis-ci.org/jeancarlos2015/projetolaravelv2.0" rel="nofollow"><img src="https://travis-ci.org/jeancarlos2015/projetolaravelv2.0.svg?branch=master" alt="Build Status" data-canonical-src="https://travis-ci.org/jeancarlos2015/projetolaravelv2.0.svg?branch=master" style="max-width:100%;"></a></p>
+
+<li><a href="http://projetolaravel21.herokuapp.com/login">Versão 2 - Controle de versão no lado do cliente</a>
+</li>
+
+<p><a href="https://travis-ci.org/jeancarlos2015/projetolaravelv2.1" rel="nofollow"><img src="https://travis-ci.org/jeancarlos2015/projetolaravelv2.1.svg?branch=master" alt="Build Status" data-canonical-src="https://travis-ci.org/jeancarlos2015/projetolaravelv2.1.svg?branch=master" style="max-width:100%;"></a></p>
 
 
 

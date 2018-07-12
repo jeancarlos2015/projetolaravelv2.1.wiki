@@ -5,7 +5,7 @@
 <li><a href="http://projetolaravel21.herokuapp.com/login">RPN - Repositório de Processos de Negócios</a>
 </li>
 
-<p><a href="https://travis-ci.org/jeancarlos2015/projetolaravelv2.1" rel="nofollow"><img src="https://travis-ci.com/vitaomt/area-restrita.svg?token=MdC7a24pnSwoVtKDPgCv&branch=master" alt="Build Status" data-canonical-src="https://travis-ci.com/vitaomt/area-restrita.svg?token=MdC7a24pnSwoVtKDPgCv&branch=master" style="max-width:100%;"></a></p>
+<p><a href="https://travis-ci.org/jeancarlos2015/projetolaravelv2.1" rel="nofollow"><img src="https://travis-ci.com/jeancarlos2015/projetolaravelv2.1.svg?token=MdC7a24pnSwoVtKDPgCv&branch=master" alt="Build Status" data-canonical-src="https://travis-ci.com/jeancarlos2015/projetolaravelv2.1.svg?token=MdC7a24pnSwoVtKDPgCv&branch=master" style="max-width:100%;"></a></p>
 
 
 
